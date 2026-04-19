@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_celsius"
+        android:icon="@drawable/units_f"
+        android:title="@string/string_celsius"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_calendar"
+        android:checkable="false"
+        android:checked="false"
+        android:icon="@drawable/daily"
+        android:title="@string/calendar"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_location"
+        android:icon="@drawable/location"
+        android:title="@string/location"
+        app:showAsAction="ifRoom" />
+</menu>

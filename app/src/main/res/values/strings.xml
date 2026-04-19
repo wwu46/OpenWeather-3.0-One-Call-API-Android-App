@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">OpenWeather App</string>
+    <string name="calendar">calendar</string>
+    <string name="location">location</string>
+    <string name="celsius">celsius</string>
+    <string name="string_celsius" />
+</resources>
